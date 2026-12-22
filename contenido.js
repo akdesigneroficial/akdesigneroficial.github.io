@@ -545,8 +545,8 @@ window.CONTENIDO = {
   ],
 
   habilidades: [
-    { grupo: "Edición y producción audiovisual", lista: ["Premiere Pro", "After Effects", "Audition", "Media Encoder", "Cinema 4D", "Blender", "OBS Studio"] },
-    { grupo: "Diseño", lista: ["Photoshop", "Illustrator", "InDesign", "Acrobat"] },
+    { grupo: "Edición y producción audiovisual", lista: ["Premiere Pro", "After Effects", "CapCut", "Audition", "Media Encoder", "Cinema 4D", "Blender", "OBS Studio"] },
+    { grupo: "Diseño", lista: ["Photoshop", "Illustrator", "InDesign", "Canva", "Acrobat"] },
     { grupo: "Inteligencia artificial", lista: ["Dirección creativa de animación con IA", "Claude", "ElevenLabs para voz"] },
     { grupo: "Habilidades técnicas", lista: ["Motion graphics", "rotoscopia y trackeo", "animación 3D", "entornos 360°", "fotografía de producto", "digitalización de acervos con ScanTailor"] },
     { grupo: "Habilidades profesionales", lista: ["Trabajo en equipo", "comunicación", "puntualidad y compromiso", "responsabilidad"] },
