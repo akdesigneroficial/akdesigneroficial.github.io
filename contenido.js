@@ -121,7 +121,7 @@ window.CONTENIDO = {
     {
       titulo: "Emergents Ascendant: transición",
       categoria: "Motion graphics",
-      anio: "2026",
+      anio: "2025",
       descripcion: "Transición para las transmisiones de la liga: las formas del emblema cruzan la pantalla y descubren el logotipo.",
       participacion: "Motion graphics en After Effects",
       cliente: "Emergents Ascendant",
@@ -133,7 +133,7 @@ window.CONTENIDO = {
     {
       titulo: "Hexaleague: picks y bans",
       categoria: "Motion graphics",
-      anio: "2026",
+      anio: "2025",
       descripcion: "Overlay de League of Legends en funcionamiento, durante la selección y el bloqueo de campeones de cada equipo.",
       participacion: "Motion graphics en After Effects",
       cliente: "Hexaleague",
@@ -145,7 +145,7 @@ window.CONTENIDO = {
     {
       titulo: "Hexaleague: overlay de League of Legends",
       categoria: "Motion graphics",
-      anio: "2026",
+      anio: "2025",
       descripcion: "Fondo animado para presentar los tres partidos de la jornada, con espacios libres para los equipos.",
       participacion: "Motion graphics en After Effects",
       cliente: "Hexaleague",
@@ -158,7 +158,7 @@ window.CONTENIDO = {
     {
       titulo: "Hexaleague: transición de League of Legends",
       categoria: "Motion graphics",
-      anio: "2026",
+      anio: "2025",
       descripcion: "Transición en azul y rojo, los colores de los dos lados de la partida, con el emblema de la liga.",
       participacion: "Motion graphics en After Effects",
       cliente: "Hexaleague",
@@ -171,7 +171,7 @@ window.CONTENIDO = {
     {
       titulo: "Hexaleague: overlay de Valorant",
       categoria: "Motion graphics",
-      anio: "2026",
+      anio: "2025",
       descripcion: "Versión para Valorant de la pantalla de tres partidos, con formas angulares en turquesa.",
       participacion: "Motion graphics en After Effects",
       cliente: "Hexaleague",
@@ -184,7 +184,7 @@ window.CONTENIDO = {
     {
       titulo: "Hexaleague: transición de Valorant",
       categoria: "Motion graphics",
-      anio: "2026",
+      anio: "2025",
       descripcion: "Transición de rombos concéntricos que se abren hasta el emblema de la liga.",
       participacion: "Motion graphics en After Effects",
       cliente: "Hexaleague",
@@ -197,9 +197,9 @@ window.CONTENIDO = {
     {
       titulo: "Emergents Ascendant: formato del torneo",
       categoria: "Motion graphics",
-      anio: "2026",
+      anio: "2025",
       descripcion: "Video vertical que explica el torneo de Valorant: dieciséis equipos, cuatro grupos y el bracket hasta el campeón.",
-      participacion: "Motion graphics en After Effects",
+      participacion: "Motion graphics en After Effects, grabación y edición de audio y video",
       cliente: "Emergents Ascendant",
       video: "medios/video/emergents-ascendant-formato-del-torneo.mp4",
       portada: "medios/portadas/emergents-ascendant-formato-del-torneo.jpg",
