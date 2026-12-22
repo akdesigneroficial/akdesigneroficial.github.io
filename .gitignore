@@ -1,0 +1,11 @@
+# Solo se publica el sitio. Todo lo demás (originales, herramientas) queda fuera.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/contenido.js
+!/css/
+!/js/
+!/medios/
+!/cv/
+.DS_Store
