@@ -47,8 +47,13 @@ const filas = lista => {
     for (const x of tramo) { fila.push(x); suma += x.r; if (suma >= objetivo - .05) soltar(); }
     soltar(); tramo = [];
   };
+  let sola = null; // en celular: lo horizontal va solo y lo vertical en pares
   for (const x of lista) {
-    if (x.destacado && x.r > 1.2) { cerrar(); salida.push([[x], meta]); } else tramo.push(x);
+    if (w <= 600) {
+      if (x.r > 1.05) salida.push([[x], x.r]);
+      else if (sola) { sola[0].push(x); sola[1] += x.r; sola = null; }
+      else salida.push(sola = [[x], x.r]);
+    } else if (x.destacado && x.r > 1.2) { cerrar(); salida.push([[x], meta]); } else tramo.push(x);
   }
   cerrar();
   const minimo = meta * .77;
@@ -158,7 +163,7 @@ const medio = x => {
   if (!x.video) return `<img src="${esc(x.imagen || x.portada)}" alt="${esc(x.titulo)}">`;
   const e = incrustado(x.video);
   return e ? `<iframe src="${esc(e)}" title="${esc(x.titulo)}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`
-    : `<video src="${esc(x.video)}" ${x.portada ? `poster="${esc(x.portada)}"` : ''} controls autoplay playsinline preload="metadata"></video>`;
+    : `<video src="${esc(x.video)}" ${x.portada ? `poster="${esc(x.portada)}"` : ''} controls autoplay ${x.bucle ? 'loop' : ''} playsinline preload="metadata"></video>`;
 };
 const vecinos = x => { const g = piezas.filter(y => y.grupo === x.grupo), v = visibles(g); return v.includes(x) ? v : g; };
 const mostrar = x => {

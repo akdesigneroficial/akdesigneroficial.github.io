@@ -41,6 +41,7 @@ window.CONTENIDO = {
      formato:   16:9 · 9:16 · 1:1 · 4:5 · 2.39:1
      formatoPortada: solo si la miniatura lleva otra proporción, por ejemplo
                 para no mostrar las franjas negras de un video de cine
+     bucle:     true = el video se repite solo (para clips de pocos segundos)
      destacado: true = ocupa todo el ancho (solo videos horizontales) */
   audiovisual: [
     {
@@ -115,6 +116,94 @@ window.CONTENIDO = {
       video: "medios/video/como-sabe-la-pantalla-donde-la-tocas.mp4",
       portada: "medios/portadas/como-sabe-la-pantalla-donde-la-tocas.jpg",
       adelanto: "medios/video/como-sabe-la-pantalla-donde-la-tocas-adelanto.mp4",
+      formato: "9:16"
+    },
+    {
+      titulo: "Emergents Ascendant: transición",
+      categoria: "Motion graphics",
+      anio: "2026",
+      descripcion: "Transición para las transmisiones de la liga: las formas del emblema cruzan la pantalla y descubren el logotipo.",
+      participacion: "Motion graphics en After Effects",
+      cliente: "Emergents Ascendant",
+      video: "medios/video/emergents-ascendant-transicion.mp4",
+      portada: "medios/portadas/emergents-ascendant-transicion.jpg",
+      adelanto: "medios/video/emergents-ascendant-transicion-adelanto.mp4",
+      formato: "16:9"
+    },
+    {
+      titulo: "Hexaleague: picks y bans",
+      categoria: "Motion graphics",
+      anio: "2026",
+      descripcion: "Overlay de League of Legends en funcionamiento, durante la selección y el bloqueo de campeones de cada equipo.",
+      participacion: "Motion graphics en After Effects",
+      cliente: "Hexaleague",
+      video: "medios/video/hexaleague-picks-y-bans.mp4",
+      portada: "medios/portadas/hexaleague-picks-y-bans.jpg",
+      adelanto: "medios/video/hexaleague-picks-y-bans-adelanto.mp4",
+      formato: "16:9"
+    },
+    {
+      titulo: "Hexaleague: overlay de League of Legends",
+      categoria: "Motion graphics",
+      anio: "2026",
+      descripcion: "Fondo animado para presentar los tres partidos de la jornada, con espacios libres para los equipos.",
+      participacion: "Motion graphics en After Effects",
+      cliente: "Hexaleague",
+      video: "medios/video/hexaleague-overlay-de-league-of-legends.mp4",
+      portada: "medios/portadas/hexaleague-overlay-de-league-of-legends.jpg",
+      adelanto: "medios/video/hexaleague-overlay-de-league-of-legends-adelanto.mp4",
+      formato: "16:9",
+      bucle: true
+    },
+    {
+      titulo: "Hexaleague: transición de League of Legends",
+      categoria: "Motion graphics",
+      anio: "2026",
+      descripcion: "Transición en azul y rojo, los colores de los dos lados de la partida, con el emblema de la liga.",
+      participacion: "Motion graphics en After Effects",
+      cliente: "Hexaleague",
+      video: "medios/video/hexaleague-transicion-de-league-of-legends.mp4",
+      portada: "medios/portadas/hexaleague-transicion-de-league-of-legends.jpg",
+      adelanto: "medios/video/hexaleague-transicion-de-league-of-legends-adelanto.mp4",
+      formato: "16:9",
+      bucle: true
+    },
+    {
+      titulo: "Hexaleague: overlay de Valorant",
+      categoria: "Motion graphics",
+      anio: "2026",
+      descripcion: "Versión para Valorant de la pantalla de tres partidos, con formas angulares en turquesa.",
+      participacion: "Motion graphics en After Effects",
+      cliente: "Hexaleague",
+      video: "medios/video/hexaleague-overlay-de-valorant.mp4",
+      portada: "medios/portadas/hexaleague-overlay-de-valorant.jpg",
+      adelanto: "medios/video/hexaleague-overlay-de-valorant-adelanto.mp4",
+      formato: "16:9",
+      bucle: true
+    },
+    {
+      titulo: "Hexaleague: transición de Valorant",
+      categoria: "Motion graphics",
+      anio: "2026",
+      descripcion: "Transición de rombos concéntricos que se abren hasta el emblema de la liga.",
+      participacion: "Motion graphics en After Effects",
+      cliente: "Hexaleague",
+      video: "medios/video/hexaleague-transicion-de-valorant.mp4",
+      portada: "medios/portadas/hexaleague-transicion-de-valorant.jpg",
+      adelanto: "medios/video/hexaleague-transicion-de-valorant-adelanto.mp4",
+      formato: "16:9",
+      bucle: true
+    },
+    {
+      titulo: "Emergents Ascendant: formato del torneo",
+      categoria: "Motion graphics",
+      anio: "2026",
+      descripcion: "Video vertical que explica el torneo de Valorant: dieciséis equipos, cuatro grupos y el bracket hasta el campeón.",
+      participacion: "Motion graphics en After Effects",
+      cliente: "Emergents Ascendant",
+      video: "medios/video/emergents-ascendant-formato-del-torneo.mp4",
+      portada: "medios/portadas/emergents-ascendant-formato-del-torneo.jpg",
+      adelanto: "medios/video/emergents-ascendant-formato-del-torneo-adelanto.mp4",
       formato: "9:16"
     },
     {
@@ -458,7 +547,6 @@ window.CONTENIDO = {
       descripcion: "Colores primarios y saturación, con ajuste en Camera Raw.",
       imagen: "medios/diseno/foto-color.jpg", formato: "690:1065"
     },
-    { titulo: "Hexaleague", tipo: "Esports", descripcion: "Diseño de overlays animados y transición para la liga." },
     { titulo: "Velez", tipo: "Impresión", descripcion: "Diseño de negativos para serigrafía." },
     { titulo: "Centro de Reparaciones ImMac", tipo: "Marca y publicidad", descripcion: "Diseño y estilo de marca, piezas para impresión, banners publicitarios y fotografía de productos." }
   ],
